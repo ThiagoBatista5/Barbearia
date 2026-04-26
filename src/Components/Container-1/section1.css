@@ -1,0 +1,142 @@
+/*DIV principal da section, logo e localização*/
+.main {
+  position: relative;
+  top: 120px;
+  left: 380px;
+  width: 100% auto;
+  margin:0;
+  max-width: 720px;
+  transition: 0.2s;
+}
+/*section da parte de localização, recife,pe..*/
+section{
+  padding: 50px;
+  padding-left: 68px;
+}
+
+/*linha span secudaria branca-menor*/
+.linha2{
+  position: absolute;
+  margin: 0;
+  display: block;
+  background-color: rgba(255, 255, 255, 0.4);
+  width: 10px;
+  height: 1px;
+  left: 265px;
+  bottom: 167px;
+}
+/*loc-est.200etc*/
+.loc {
+  position: relative;
+  left:75px;
+  bottom: 98px;
+  color: rgba(255, 255, 255, 0.776);
+  font-size: 25px;
+}
+/*recife.pe*/
+.loc2{
+  position: absolute;
+  left: 285px;
+  bottom: 150px;
+  font-size: 25px;
+  color: rgba(255, 217, 0, 0.73);
+}
+#logo-inicio{
+  position: absolute;
+  left: 100px;
+  top: 0px;
+  width: 370px;
+  margin: 5px;
+  height: 350px;
+  border-radius: 100%;
+  border: 0.5px solid rgba(255, 255, 255, 0.597);
+}
+
+.botao-agendar{
+  position: absolute;
+  background-color: transparent;
+  top: 420px;
+  right: 700px;
+  padding: 15px;
+  width:  200px;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 24px;
+  font-weight: 200;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.botao-agendar:focus{
+  background-color: rgba(0, 0, 0, 0.682);
+  color: gold;
+  transition: 0.3s;
+  border-radius: 15px;
+
+}
+.botao-servicos{
+  position: absolute;
+  margin:0;
+  top: 425px;
+  left: 580px;
+  text-decoration: none;
+  color: white;
+  font-size: 25px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: 50;
+}
+.seta{
+  position: absolute;
+  left: 100px;
+  bottom: 0px;
+  top: 8px;
+  font-size: 20px;
+  font-weight: 100;
+}
+
+.botao-servicos:focus{
+  color: rgb(131, 112, 5);
+  left: 870px;
+  transition: 0.4s;
+}
+@media (max-width:600px){
+  .main{
+    left: 0px;
+  }
+
+  /*linha branca menor*/
+  .linha2{
+   left: 245px;
+   bottom: 160px;
+  }
+  /*loc-est.200etc*/
+.loc{
+   left: 60px;
+   font-size: 20px;
+}
+  /*loc2-recife*/
+  .loc2{
+   left: 270px;
+   bottom: 145px;
+  }
+  #logo-inicio{
+    left: 65px;
+  }
+  .botao-agendar{
+    left: 0px;
+    width: 180x;
+    top:400px ;
+    border-radius: 20px;
+  }
+  .botao-agendar:focus{
+    border-radius: 25px;
+  }
+  .botao-servicos{
+    top: 415px;
+    left: 350px;
+  }
+  .botao-servicos:focus{
+    left: 360px;
+    color: rgba(255, 217, 0, 0.712);
+  }
+}

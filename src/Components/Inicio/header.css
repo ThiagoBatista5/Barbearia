@@ -1,0 +1,26 @@
+
+
+/* cabeça da pagina */
+header {
+  background-color: rgba(0, 0, 0, 0.486);
+  backdrop-filter: blur(10px);
+  position: fixed;
+  width: 100%;
+  z-index: 100;
+  height:70px;
+}
+
+/*titulo da pagina*/
+#titulo{
+   color: rgba(255, 255, 255, 0.805);
+   position: absolute;
+   left: 535px;
+   top: 0px;
+   font-size: 50px;
+   font-weight: 300;
+}
+@media (max-width:600px){
+  #titulo{
+    left: 27%;
+  }
+}

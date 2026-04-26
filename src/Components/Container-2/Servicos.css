@@ -1,0 +1,154 @@
+/*div/menu principal*/
+.main-2{
+    position: relative;
+    top: 300px;
+    left: 0px;
+
+}
+/*linha branca de divisao*/
+.linha-3{
+    background-color: rgba(255, 255, 255, 0.844);
+    position: absolute;
+    display: block;
+    top: 150px;
+    width: 100%;
+    height: 0.5px;
+    opacity: 30%;
+}
+
+/*titulo h1/span*/
+.Precos {
+  position: absolute;
+  left: 470px;
+  top: 170px;
+  color: rgba(255, 255, 255, 0.704);
+  font-size: 50px;
+}
+.precos-2 {
+  position: absolute;
+  left: 180px;
+  color: rgba(255, 217, 0, 0.733);
+}
+/*div/main dos cards de precos*/
+.main-precos{
+    position: relative;
+    left: 412px;
+    top: 600px;
+    max-width: 500px;
+}
+#corte-classico, #barba-completa, #corte-barba, #Pigmentacao{
+    background-color: rgba(255, 255, 255, 0.761);
+    backdrop-filter: blur(10px);
+    margin: 15px;
+    margin-bottom: 25px;
+    height: 380px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 2px 2px rgba(125, 124, 124, 0.015);
+}
+#h1-preco1{
+    position: absolute;
+    left: 130px;
+    font-size:40px ;
+    top: 40px;
+    color: black;
+}
+#h1-preco2{
+   position: absolute;
+    left: 118px;
+    font-size:40px ;
+    top: 40px;
+    color: black;
+}
+
+#h1-preco3{
+   position: absolute;
+    left: 126px;
+    font-size:40px ;
+    top: 40px;
+    color: black;
+}
+/*linha amarela span do card de preços*/
+#linha-preco{
+    position: absolute;
+    display: block;
+    background-color:rgb(110, 111, 121);
+    opacity: 96%;
+    height: 28px;
+    width: 470px;
+    left: 0px;
+    top: 0px;
+    border-radius: 19px 19px 0px 0px;
+}
+/*paragrafo de especificação de cada estilo de corte*/
+#paragrafo1{
+    position: absolute;
+    top: 110px;
+    font-size: 25px;
+    left: 20px;
+}
+#paragrafo2{
+  position: absolute;
+    top: 110px;
+    font-size: 25px;
+    left: 75px;
+}
+#paragrafo3{
+    position: absolute;
+    top: 110px;
+    font-size: 25px;
+    left: 40px;
+}
+/*estilização do valor*/
+.valor-preco{
+  position: absolute;
+  top: 200px;
+  left: 190px;
+  font-size: 60px;
+}
+/*preco-1 preco-2 preco-3 faz tudo parte do card de preco e especificação da paginas de precos*/
+#preco-1, #preco-2, #preco-3{
+    position: absolute;
+    top: 230px;
+    left: 140px;
+    font-size: 30px;
+    color:#3d1b05;
+}
+/*botão para ir pra pag de agendamento*/
+#agendamento{
+    position: absolute;
+    top: 310px;
+    left: 133px;
+    width: 220px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: #3d1b05;
+    padding-bottom: 2px;
+    border: none;
+    font-size: 24px;
+    color: rgba(255, 255, 255, 0.863);
+    cursor: pointer;
+    transition: 0.2s;
+}
+#agendamento:focus{
+    background-color: rgba(255, 255, 255, 0.788);
+    color: #3d1b05;
+    transition: 0.3s;
+    border-radius: 30px;
+}
+@media (max-width:600px){
+    .main-2{
+        left: 0px;
+    }
+    .linha-3{
+        left: 0px;
+        color: rgba(255, 255, 255, 0.596);
+        height: 1px;
+    }
+    .Precos{
+        left: 80px;
+    }
+    .main-precos{
+        left: 1%;
+        
+    }
+}

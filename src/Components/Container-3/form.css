@@ -1,0 +1,132 @@
+.cabeca-form{
+    background-color: rgba(163, 158, 158, 0.168);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.165);
+    position: relative;
+    border-radius: 25px;
+    top: 600px;
+    left: 420px;
+    max-width: 700px;
+    width: 480px;
+    height: 690px;
+}
+/*aqui vai ficar o focus da div /form*/
+.Conteudo-form{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    height: 500px;
+}
+/*titulo do formulario*/
+.Titulo-form{
+    position: absolute;
+    left: 110px;
+    top: 50px;
+    color: rgba(255, 255, 255, 0.762);
+    font-size:45px;
+}
+/*paragrafo do form acima do titulo*/
+.p-form{
+    position: absolute;
+    left: 192px;
+    top: 10px;
+    font-size: 18px;
+    font: 500;
+    color:rgba(255, 255, 255, 0.466);
+}
+/*segundo titulo/span-horario*/
+.hr-t2{
+    position: absolute;
+    top: 55px;
+    left: 250px;
+    font-size: 40px;
+    color: rgba(255, 217, 0, 0.696);
+    font-weight: 200;
+}
+.texto{
+    position: absolute;
+    top: 135px;
+    left: 88px;
+    font-size: 20px;
+    color: rgba(255, 255, 255, 0.507);
+    font: 100;
+}
+/*todos os inputs do form*/
+label{
+    position: relative;
+    top: 39.5%;
+    left: 50px;
+    font-size: 18px;
+    color: rgba(255, 217, 0, 0.499);
+}
+input{
+    position:relative;
+    background-color: rgba(0, 0, 0, 0.655);
+    backdrop-filter: blur(20px);
+    left: 35px;
+    width: 400px;
+    height: 45px;
+    top: 200px;
+    margin: 5px;
+    padding-left: 10px;
+    border: none;
+    border: 1px solid rgba(255, 255, 255, 0.211);
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+    color: rgba(255, 255, 255, 0.548);
+    transition: 0.2s;
+    font-size: 18px;
+}
+input:hover{
+    border: 0.5px solid rgba(255, 255, 255, 0.479);
+}
+input:focus{
+    border-radius: 15px;
+    border: 0.5px solid rgba(255, 255, 255, 0.411);
+    transition: 0.2s;
+}
+ul{
+    display: none;
+}
+::-webkit-inner-spin-button, ::-webkit-outer-spin-button{
+    -webkit-appearance: none;
+    margin: 0;
+}
+::placeholder{
+    position: relative;
+    left: 5px;
+    font-weight: 100;
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.556);
+}
+
+.confirm-agendamento{
+    position: absolute;
+    background-color:rgba(255, 255, 255, 0.992);
+    border: none;
+    border: solid 0.5px rgba(255, 217, 0, 0.63);
+    border-radius: 10px;
+    width: 170px;
+    height: 40px;
+    top: 631px;
+    margin: 0px;
+    left: 155px;
+    font-size: 19px;
+    color: black;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.confirm-agendamento:focus{
+    background-color: rgba(0, 0, 0, 0.798);
+    transition: 0.3s;
+    border: 0.5px solid rgba(255, 217, 0, 0.531);
+    color: white;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+@media(max-width:600px){
+    .cabeca-form{
+        left: 3%;
+        width: 478px;
+    }
+}
